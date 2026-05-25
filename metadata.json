@@ -1,0 +1,6 @@
+{
+  "name": "CineCap Pro",
+  "description": "A cinematic video editor combining CapCut AI editing dynamics with KineMaster pro multitrack timeline precision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
